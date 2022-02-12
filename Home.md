@@ -2,7 +2,7 @@ Welcome to the MO436/MC934 -- Machine Learning under the hood
 
 ## Table of Contents
 
-1. [ONNX](https://github.com/MO436-MC934/notebooks/wiki/1.ONNX#1-Onnx)
+1. [ONNX](https://github.com/MO436-MC934/notebooks/wiki/1.ONNX-Model#1-Onnx-model)
 
 2. [The GLOW Platform](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-Platform#2-Glow-Platform)
 
@@ -12,15 +12,13 @@ Welcome to the MO436/MC934 -- Machine Learning under the hood
 
     2.3 [Running the Inference]()
 
+    2.1 [Backend-Specific Nodes and Instructions]()
+
+    2.2 [Backend-Specific Transformations]()
+
+    2.3 [Creating Bundles for CPU Backend]()
+
 3. [GEMM Optimization]()
-
-    3.1 [NMP Backend-Specific Nodes and Instructions]()
-
-    3.2 [NMP Backend-Specific Transformations]()
-
-    3.3 [Creating bundles for NMP Backend]()
-
-    3.4 [Quantization]()
 
 4. [ML Code Optimization]()
 
