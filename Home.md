@@ -6,17 +6,27 @@ Welcome to the MO436/MC934 -- Machine Learning under the hood
 
 2. [The GLOW Platform](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-Platform#2-Glow-Platform)
 
+ Part One
+
     2.1 [Building the Environment]()
 
     2.2 [Compiling the Model]()
 
     2.3 [Running the Inference]()
 
-    2.1 [Backend-Specific Nodes and Instructions]()
+    2.4 [Using Containers]()
 
-    2.2 [Backend-Specific Transformations]()
+  Part Two
 
-    2.3 [Creating Bundles for CPU Backend]()
+    2.5 [Backend-Specific Transformations]()
+
+    2.6 [CPU Backend-Specific Nodes and Instructions]()
+
+    2.7 [Creating Bundles for CPU Backend]()
+
+    2.8 [Quantization]()
+
+    2.7 [Second Project]()
 
 3. [GEMM Optimization]()
 
