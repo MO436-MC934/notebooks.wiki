@@ -16,13 +16,13 @@ Welcome to the MO436/MC934 -- Machine Learning under the hood
 
     2.5. [CPU Backend](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#25-cpu-backend)
 
-    2.6. [CPU Backend-Specific Nodes and Instructions]()
+    2.6. [Backend-Specific Nodes and Instructions](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#26-backend-specific-nodes-and-instructions)
 
-    2.7. [Creating Bundles for CPU Backend]()
+    2.7. [Creating Bundles for CPU Backend](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#27-creating-bundles-for-cpu-backend)
 
-    2.8. [Quantization]()
+    2.8. [Working with Quantization](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#28-working-with-quantization)
 
-    2.9. [Second Project]()
+    2.9. [Second Project](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#29-second-project)
 
 3. [GEMM Optimization]()
 
