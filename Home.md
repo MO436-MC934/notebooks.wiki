@@ -6,7 +6,7 @@ Welcome to the MO436/MC934 -- Machine Learning under the hood
 
 2. [The GLOW Platform](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-Platform#2-Glow-Platform)
 
- Part One
+### Part One
 
     2.1 [Building the Environment](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#21-building-the-environment)
 
@@ -16,7 +16,7 @@ Welcome to the MO436/MC934 -- Machine Learning under the hood
 
     2.4 [Using Containers](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#24-using-containers)
 
-  Part Two
+ ### Part Two
 
     2.5 [CPU Backend](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#25-cpu-backend)
 
