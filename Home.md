@@ -24,11 +24,11 @@ Welcome to the MO436/MC934 -- Machine Learning under the hood
 
     2.9. [Second Project](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#29-second-project)
 
-3. [GEMM Optimization]()
+3. [GEMM Optimization](https://github.com/MO436-MC934/notebooks/wiki/3.GEMM-Optimization#3-gemm-optimization)
 
-4. [ML Code Optimization]()
+4. [ML Code Optimization](https://github.com/MO436-MC934/notebooks/wiki/4.ML-Code#4-ml-code-optimization)
 
-5. [The JAX Library]()
+5. [The JAX Library](https://github.com/MO436-MC934/notebooks/wiki/5.JAX-Library#5-the-jax-library)
 
 
 
