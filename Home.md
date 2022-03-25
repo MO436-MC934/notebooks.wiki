@@ -14,15 +14,15 @@ Welcome to the MO436/MC934 -- Machine Learning under the hood
 
     2.4. [Using Containers](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#24-using-containers)
 
-    2.5. [CPU Backend](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#25-cpu-backend)
+    2.5. [Design of Glow Intermediate Representation](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#25-design-of-the-glow-intermediate-representation)
 
-    2.6. [Backend-Specific Nodes and Instructions](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#26-backend-specific-nodes-and-instructions)
+    2.6. [CPU Backend](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#26-cpu-backend)
 
-    2.7. [Creating Bundles for CPU Backend](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#27-creating-bundles-for-cpu-backend)
+    2.7. [Working with Quantization](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#27-working-with-quantization)
 
-    2.8. [Working with Quantization](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#28-working-with-quantization)
+    2.8. [Glow Optimization passes](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#28-glow-optimization-passes)
 
-    2.9. [Second Project](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#29-second-project)
+    2.9. [Project P2](https://github.com/MO436-MC934/notebooks/wiki/2.Glow-PLatform#29-project-p2)
 
 3. [GEMM Optimization](https://github.com/MO436-MC934/notebooks/wiki/3.GEMM-Optimization#3-gemm-optimization)
 
